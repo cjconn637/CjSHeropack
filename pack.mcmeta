@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "cjsheropack",
+        "pack_format": 15,
+        "description": "Addon for my server",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

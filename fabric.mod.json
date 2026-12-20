@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Cj"
+    ],
+    "environment": "*",
+    "id": "cjsheropack",
+    "version": "1.0.0",
+    "name": "cj's Heropack",
+    "description": "Addon for my server",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}
